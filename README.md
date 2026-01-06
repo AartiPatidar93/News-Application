@@ -1,1 +1,1 @@
-# News-Application
+# News-Website-Project
